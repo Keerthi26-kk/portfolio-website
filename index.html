@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEERTHIKA | AI Engineer | Data Scientist | Business Analyst</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#000;
+  color:#fff;
+  overflow-x:hidden;
+  scroll-behavior:smooth;
+}
+
+/* ===== CURSOR ===== */
+.cursor{
+  width:22px;height:22px;
+  border-radius:50%;
+  position:fixed;
+  background:#ff003c;
+  box-shadow:0 0 12px #ff003c,0 0 25px #ff003c;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  z-index:9999;
+}
+.trail{
+  position:fixed;
+  width:12px;height:12px;
+  border-radius:50%;
+  background:rgba(255,0,60,0.6);
+  box-shadow:0 0 12px #ff003c,0 0 25px #ff003c;
+  pointer-events:none;
+  animation:trailFade .8s linear forwards;
+  z-index:9998;
+}
+@keyframes trailFade{
+  0%{opacity:0.9;transform:scale(1)}
+  100%{opacity:0;transform:scale(.2)}
+}
+
+/* ===== HERO ===== */
+.hero{
+  height:100vh;
+  background:url("hero-image.jpg") center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+  z-index:1;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  z-index:1;
+}
+.hero h1{
+  font-size:4rem;
+  letter-spacing:4px;
+  color:#fff;
+  text-shadow:0 0 6px #ff003c,0 0 15px rgba(255,0,60,0.5),0 0 25px rgba(255,0,60,0.3);
+  margin-bottom:12px;
+  position:relative;
+  z-index:2;
+}
+.hero h2{
+  color:#ffccd5;
+  margin:10px 0;
+  font-size:2rem;
+  position:relative;
+  z-index:2;
+}
+.hero p{
+  max-width:650px;
+  line-height:1.6em;
+  position:relative;
+  z-index:2;
+}
+
+/* NAV */
+nav{
+  position:sticky;top:0;
+  background:#6D001A;
+  padding:14px;text-align:center;
+  z-index:1000;
+}
+nav a{
+  color:#fff;
+  margin:0 18px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* SECTIONS */
+section{padding:60px 10%}
+h3{margin-bottom:20px;font-size:1.9rem;color:#ffccd5;}
+
+/* IMAGE PLACEHOLDER */
+.section-img{
+  width:100%;
+  height:220px;
+  background:#111;
+ 
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#555;
+  font-size:14px;
+}
+
+/* CARD */
+.card{
+  background:#111;
+  padding:22px;
+  border-radius:12px;
+  margin-bottom:18px;
+  border:1px solid #222;
+  transition:.4s;
+}
+.card:hover{
+  transform:translateY(-8px) scale(1.04);
+  border:1px solid #ff003c;
+  box-shadow:0 0 30px #ff003c;
+}
+
+/* PROJECT GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+/* PROJECT IMAGE */
+.project-img{
+  width:100%;
+  height:150px;
+  background:#0d0d0d;
+  border:2px dashed #333;
+  margin-bottom:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#555;
+  font-size:14px;
+}
+
+/* SKILLS */
+.skills span{
+  display:inline-block;
+  background:#6D001A;
+  padding:8px 14px;
+  margin:6px;
+  border-radius:20px;
+}
+
+footer{
+  background:#6D001A;
+  text-align:center;
+  padding:20px;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+<div class="cursor"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>KEERTHIKA</h1>
+  <h2>AI Engineer • Data Scientist • Business Analyst</h2>
+  <p>Fresher in Computer Science and Business Systems with knowledge of Machine Learning, Data Analysis, Python, and SQL. Hands-on experience in predictive modeling and real-world projects. Leadership and teamwork demonstrated through academic event management.</p>
+</div>
+
+<!-- NAV -->
+<nav>
+<a href="#summary">Summary</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#certifications">Certifications</a>
+<a href="#languages">Languages</a>
+<a href="#resume">Resume</a>
+</nav>
+
+<!-- SUMMARY -->
+<section id="summary">
+<h3>Professional Summary</h3>
+<div class="section-img">
+     <img src="B1.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="card">
+Hands-on experience in building predictive models and real-world problem-based projects. Leadership and teamwork skills developed through organizing academic events and activities. Business and analytical mindset applied to data-driven solutions.
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h3>Education</h3>
+<div class="section-img">
+  <img src="k2.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="card">B.Tech in Computer Science and Business Systems – Anna University, Chennai (2023 - 2027) CGPA: 8.6/10</div>
+<div class="card">Higher Secondary (Class XII) – State Board (2022 - 2023) Score: 543/600</div>
+<div class="card">Secondary School (Class X) – State Board (2020 - 2021) Result: All Pass</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h3>Projects</h3>
+<div class="section-img">
+  <img src="P6.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="grid">
+
+<!-- CARE-24 -->
+<div class="card">
+  <div class="project-img">
+    <img src="P1.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+  <b>AI-Driven Clinical Decision Support System (CARE-24)</b>
+
+  <p style="margin-top:10px;"><b>Situation:</b> Physicians often prescribe antibiotics before complete lab reports are available, increasing the risk of treatment failure and resistance.</p>
+
+  <p style="margin-top:8px;"><b>Task:</b> Design an AI system to support early and accurate antibiotic selection.</p>
+
+  <p style="margin-top:8px;"><b>Action:</b> Developed a machine learning clinical decision system integrating patient data, pathogen details, lab indicators, and treatment cost. Used ensemble models to predict success probability, recovery time, and confidence level.</p>
+
+  <p style="margin-top:8px;"><b>Result:</b> Enabled faster, data-driven decisions, reduced treatment uncertainty, and prepared for real-world clinical application and publication.</p>
+
+  <p style="margin-top:8px;"><b>Technologies:</b> Python, Machine Learning, Ensemble Models, Scikit-learn, Pandas, Medical Data Analysis, Explainable AI</p>
+</div>
+
+<!-- ECO-GUARDIAN -->
+<div class="card">
+  <div class="project-img">
+    <img src="P2.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+  <b>ECO-Guardian: Real-Time AI Acoustic Surveillance</b>
+
+  <p style="margin-top:10px;"><b>Situation:</b> Forest threats like illegal logging and fires often go undetected in remote areas where cameras are ineffective.</p>
+
+  <p style="margin-top:8px;"><b>Task:</b> Develop an early-warning system using sound-based monitoring.</p>
+
+  <p style="margin-top:8px;"><b>Action:</b> Built the MN-Net deep learning model to analyze Mel-spectrogram audio signals and detect harmful events such as chainsaws, gunshots, and fire sounds. Optimized for edge devices.</p>
+
+  <p style="margin-top:8px;"><b>Result:</b> Enabled early threat detection, real-time alerts, and a scalable solution for wildlife and forest protection.</p>
+
+  <p style="margin-top:8px;"><b>Technologies:</b> Python, Deep Learning, CNN, RNN, Audio Signal Processing, Mel-Spectrograms, Edge AI</p>
+</div>
+
+<!-- FRAUD DETECTION -->
+<div class="card">
+  <div class="project-img">
+    <img src="P3.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+  <b>Real-Time Fraud Detection System</b>
+
+  <p style="margin-top:10px;"><b>Situation:</b> Fraudulent transactions occur rapidly, leading to financial losses and operational risks.</p>
+
+  <p style="margin-top:8px;"><b>Task:</b> Build a real-time system to detect suspicious financial activities.</p>
+
+  <p style="margin-top:8px;"><b>Action:</b> Designed an anomaly detection pipeline using machine learning, focusing on feature engineering, model evaluation, and scalable processing of transaction data.</p>
+
+  <p style="margin-top:8px;"><b>Result:</b> Improved early fraud detection accuracy and strengthened reliability of financial monitoring systems.</p>
+
+  <p style="margin-top:8px;"><b>Technologies:</b> Python, Scikit-learn, Anomaly Detection, Big Data Processing, Feature Engineering, Model Evaluation</p>
+</div>
+
+<!-- RECOMMENDATION ENGINE -->
+<div class="card">
+  <div class="project-img">
+    <img src="P4.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+  <b>Scalable Recommendation Engine</b>
+
+  <p style="margin-top:10px;"><b>Situation:</b> Users disengage when platforms provide irrelevant content.</p>
+
+  <p style="margin-top:8px;"><b>Task:</b> Develop a system to deliver personalized content recommendations.</p>
+
+  <p style="margin-top:8px;"><b>Action:</b> Implemented collaborative filtering and similarity-based modeling to analyze user interaction patterns and content relationships.</p>
+
+  <p style="margin-top:8px;"><b>Result:</b> Increased content relevance and user engagement with a scalable recommendation framework.</p>
+
+  <p style="margin-top:8px;"><b>Technologies:</b> Python, Machine Learning, Collaborative Filtering, Similarity Modeling, Data Processing</p>
+</div>
+
+<!-- CHURN PREDICTION -->
+<div class="card">
+  <div class="project-img">
+    <img src="P5.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+  <b>Customer Churn Prediction</b>
+
+  <p style="margin-top:10px;"><b>Situation:</b> Businesses lose customers without early indicators, impacting revenue and growth.</p>
+
+  <p style="margin-top:8px;"><b>Task:</b> Predict customers at risk of leaving.</p>
+
+  <p style="margin-top:8px;"><b>Action:</b> Developed XGBoost-based predictive models using customer behavior data and feature selection for business interpretability.</p>
+
+  <p style="margin-top:8px;"><b>Result:</b> Enabled proactive retention strategies and provided insights into churn drivers for better decision-making.</p>
+
+  <p style="margin-top:8px;"><b>Technologies:</b> Python, XGBoost, Scikit-learn, Pandas, Feature Selection, Predictive Modeling</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+<h3>Skills</h3>
+<div class="section-img">
+  <img src="P7.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="skills">
+<span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span>
+<span>Classification</span><span>Regression</span><span>Model Evaluation</span>
+<span>Feature Engineering</span><span>Deep Learning</span>
+<span>Statistical Analysis</span><span>Data Cleaning</span><span>Data Interpretation</span>
+<span>Tableau</span><span>Matplotlib</span><span>Seaborn</span>
+<span>Problem Solving</span><span>Leadership</span>
+<span>Team Collaboration</span><span>Business Understanding</span>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+<h3>Certifications & Achievements</h3>
+<div class="section-img">
+  <img src="p8.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="card">Best Paper Award – AICTE ICSHI-2026 Conference</div>
+<div class="card">Runner-Up Paper Presentation – “Human vs AI: The Battle for Jobs”</div>
+<div class="card">Python for Data Science and Machine Learning – Udemy</div>
+<div class="card">Master SQL for Data Science – Udemy</div>
+<div class="card">Python Pandas – Great Learning</div>
+<div class="card">Entrepreneurial Management – Great Learning</div>
+<div class="card">Natural Resource Management – NPTEL (SWAYAM)</div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages">
+<h3>Languages</h3>
+<div class="section-img">
+  <img src="p10.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="card">Tamil (Native) | English (Professional)</div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+<h3>Resume</h3>
+<div class="section-img">
+  <img src="p11.jpg" alt="Professional Summary Image" style="width:100%; height:100%; object-fit:cover; border-radius:8px;">
+</div>
+<div class="card" style="text-align:center;">
+<p>Click below to view/download my full resume:</p>
+<br>
+<a href="Resume-1.pdf" target="_blank" style="
+background:#ff003c;
+color:#fff;
+padding:12px 25px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+" onmouseover="this.style.background='#ff3366'" onmouseout="this.style.background='#ff003c'">Open Resume</a>
+</div>
+</section>
+
+<footer>© 2026 KEERTHIKA | AI • Data Science • Business Analytics</footer>
+
+<!-- ===== CURSOR SCRIPT ===== -->
+<script>
+const cursor = document.querySelector(".cursor");
+let mouseX = 0, mouseY = 0;
+let posX = 0, posY = 0;
+let dragging = false;
+
+// Cursor following
+document.addEventListener("mousemove", e => {
+  mouseX = e.clientX;
+  mouseY = e.clientY;
+  if(dragging){
+    for(let i=0;i<2;i++){
+      let t=document.createElement("div");
+      t.className="trail";
+      t.style.left=(mouseX+(Math.random()*10-5))+"px";
+      t.style.top=(mouseY+(Math.random()*10-5))+"px";
+      document.body.appendChild(t);
+      setTimeout(()=>t.remove(),700);
+    }
+  }
+});
+
+function animateCursor(){
+  let dx = mouseX - posX;
+  let dy = mouseY - posY;
+  posX += dx * 0.15;
+  posY += dy * 0.15;
+  cursor.style.left = posX + "px";
+  cursor.style.top = posY + "px";
+  requestAnimationFrame(animateCursor);
+}
+animateCursor();
+document.addEventListener("mousedown",()=>dragging=true);
+document.addEventListener("mouseup",()=>dragging=false);
+</script>
+
+</body>
+</html>
